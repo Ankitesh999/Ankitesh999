@@ -22,6 +22,7 @@ I am an AI engineer and founder from India, building intelligent systems across 
 <ul>
   <li><strong>Founder & CEO, Kelpfield:</strong> one intelligent brain that runs the whole business, from decisions and money to growth, team, vendors, records, and daily operations, while the owner leads and sets the rules.</li>
   <li><strong>AI Expert & QC Reviewer, Mercor:</strong> reviewing and improving advanced AI work, so the systems people rely on are correct, safe, and genuinely useful.</li>
+  <li><strong>Benchmarks &amp; automated graders:</strong> I build benchmark tasks and pass-fail graders for AI agents (Terminal-Bench/Harbor), testing them against known-good and known-bad solutions in Docker on Linux, and reviewing agent trajectories to find where a run went wrong.</li>
   <li><strong>Researcher:</strong> published work on privacy-preserving medical AI, and a continuing interest in intelligent systems people can trust.</li>
   <li><strong>Builder:</strong> products like <a href="https://sagenav.runs-on.dev/">SageNav</a>, a career navigator that helps students find their path.</li>
 </ul>
@@ -31,7 +32,7 @@ I am an AI engineer and founder from India, building intelligent systems across 
 <img src="hd-tech-stack.svg" width="100%" alt="tech stack" />
 
 <p>
-  <strong>AI Systems:</strong> &nbsp;<samp>Agentic Systems</samp> &bull; <samp>LLM Applications</samp> &bull; <samp>RAG</samp> &bull; <samp>AI Evaluation & Quality</samp> &bull; <samp>Voice AI</samp><br/>
+  <strong>AI Systems:</strong> &nbsp;<samp>Agentic Systems</samp> &bull; <samp>LLM Applications</samp> &bull; <samp>RAG</samp> &bull; <samp>AI Evaluation & Quality</samp> &bull; <samp>Terminal-Bench / Harbor Graders</samp> &bull; <samp>Voice AI</samp><br/>
   <strong>Machine Learning:</strong> &nbsp;<samp>PyTorch</samp> &bull; <samp>TensorFlow</samp> &bull; <samp>Federated Learning</samp> &bull; <samp>Computer Vision</samp> &bull; <samp>Medical AI</samp><br/>
   <strong>Engineering:</strong> &nbsp;<samp>Python</samp> &bull; <samp>FastAPI</samp> &bull; <samp>TypeScript</samp> &bull; <samp>Next.js</samp> &bull; <samp>PostgreSQL</samp> &bull; <samp>Docker</samp> &bull; <samp>Cloud & APIs</samp>
 </p>
